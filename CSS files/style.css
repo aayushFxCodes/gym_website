@@ -1,0 +1,277 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        color: white;
+        font-family: "Baloo Bhai 2", sans-serif;
+      }
+
+      
+      @keyframes transitionin{
+        from{
+          transform:translateY(-60px);
+        }
+        to{
+          transform:translateY(0);
+        }
+      }
+      
+      
+      main{
+        animation:transitionin 0.75s ;
+      }
+      
+      .logo img {
+        width: 79px;
+        height: 70px;
+        margin: 5px 702px 0 5px;
+      }
+
+      nav {
+        position: sticky;
+        z-index: 9999;
+        width: 100.1vw;
+        top: 0px;
+        /* position:relative;
+        z-index: 1  ; */
+      }
+      
+      .nav ul {
+        display: flex;
+        align-items: center;
+        list-style: none;
+        background-color: black;
+        /* opacity: 2%; */
+        /* position:relative;
+        z-index:1; */
+      }
+      
+      .gap a {
+        text-decoration: none;
+        padding:5px;
+      }
+      
+      a:hover {
+        background-color: yellowgreen;
+        color: black;
+        border-radius: 10px;
+        /* padding: 5px; */
+        /* font-size:17px; */
+        /* font-stretch: expanded; */
+      }
+
+      .gap {
+        margin: 0 29px 0 0;
+      }
+      
+      main {
+        /* background-image: url(img6.jpg);
+        background-size: 100vw 100vh; */
+        background-color: black;
+        color: black;
+        height: 100%;
+        width:101.2%;
+      }
+
+
+
+      div img {
+        width: 100vw;
+        height: 150vh;
+      }
+
+      .topic {
+        background-image: url(https://wallpapercave.com/wp/wp8057399.jpg);
+        
+        font-size:40px;
+        color:white;
+        text-decoration:underline;
+
+        /* position:relative;
+        top:-10px; */
+        /* z-index:1; */
+        /* clip-path: polygon(0% 0%, 100% 0%, 100% 60%, 0% 100%); */
+        background-size: 100%;
+        height: 500px;
+        width: 95.5%;
+        /* margin: 0 0 100px 340px; */
+        padding: 30px;
+      }
+
+      b{
+        color:red;
+        font-size: 60px;
+      }
+
+      .jar1 ul {
+        display: flex;
+        margin: 60px 0 60px 0;
+        /* align-items: center; */
+        list-style:none;
+      }
+
+      .jar1 ul li img {
+        width: 400px;
+        height: 600px;
+        /* padding: 30px; */
+        margin: 0 20px 0 40px;
+        box-shadow:20px 20px 20px black;
+        /* border:1px  solid white;
+        border-radius:10px; */
+        transform: skewY(5deg);
+        /* position:relative;
+        z-index:0; */
+        /* top:10px; */
+      }
+
+      .jar1 ul li h1 {
+        color: red;
+        margin: 0px 0 20px 20px;
+      }
+      .jar1 ul li p {
+        color: white;
+        margin: 0 0 0 20px;
+        width: 393px;
+      }
+
+
+
+
+
+
+      .lol{
+        margin-top:50px;
+        transition:0.2s;
+      }
+
+
+      .lol a{
+        color: black;
+        margin: 44px 0 0 165px;
+        padding: 12px;
+        background-color: white;
+        border-radius: 39px;
+        font-weight: bold;
+        text-decoration: none;
+        border:1px solid black;
+      }
+
+      .lol a:hover{
+        background-color: yellow;
+        color:black;
+        box-shadow: 0px 0px 6px white;
+        border:1px solid black;
+       
+        
+      }
+      .lol:hover{
+        transform:scale(1.1);
+        /* z-index: -1; */
+      }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      .items {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        /* width: 100px;
+        height: 200px; */
+       
+        /* background-color:cadetblue;
+        border:2px solid black; */
+        width:256px;
+        padding:26px;
+        margin-top:40px;
+        border:2px solid gray;
+        border-radius:10px;
+        transition:0.2s;
+        
+        
+        
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+
+      
+
+      .items:hover{
+        box-shadow: 0px 0px 20px red;
+        border:2px solid red;
+        /* background-color: rgb(51, 48, 48); */
+        transform:scale(1.09);
+      }
+
+      
+      
+
+      .grid {
+        display: grid;
+        grid-template-columns: 25% 25% 25% 25%;
+        column-gap: 0px;
+        margin-top:67px;
+        
+        gap: 0px;
+      }
+
+      .items h2{
+        color:white;
+        margin-bottom:20px;
+      }
+
+      .items p{
+        color:white;
+        width: 300px;
+      }
+
+      .a{
+        display:flex;
+        align-items: center;
+        flex-direction: column;
+        background-image: url(kye.jpg);
+        /* filter:blur(10px); */
+        width:100%;
+        height:80px;
+        margin:35px 0 0 0 ;
+      }
+
+      .a h1{
+        color:black;
+      }
+
+      .b{
+        display:flex;
+        flex-direction: row;
+ 
+      }
+
+      .b h4{
+        color:black;
+      }
+
+      h4.P{
+        margin:0 0 0 370px;
+      }
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contact</title>
+    <link rel="stylesheet" href="contstyle.js">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        color: white;
+        font-family: "Baloo Bhai 2", sans-serif;
+      }
+
+      @keyframes transitionin {
+        from {
+          transform: translateY(-60px);
+        }
+        to {
+          transform: translateY(0);
+        }
+      }
+
+      .container , .fix {
+        animation: transitionin 0.75s;
+      }
+
+      .logo img {
+        width: 80px;
+        height: 70px;
+        margin: 5px 702px 0 5px;
+      }
+
+      nav {
+        position: sticky;
+        z-index: 9999;
+        width: 100.1vw;
+        top: 0px;
+        /* position:relative;
+        z-index: 1  ; */
+      }
+
+      .nav ul {
+        display: flex;
+        align-items: center;
+        list-style: none;
+        background-color: black;
+        /* opacity: 2%; */
+        /* position:relative;
+        z-index:1; */
+      }
+
+      .gap a {
+        text-decoration: none;
+        padding: 5px;
+      }
+
+      a:hover {
+        background-color: yellowgreen;
+        color: black;
+        border-radius: 10px;
+        /* padding: 5px; */
+        /* font-size:17px; */
+        /* font-stretch: expanded; */
+      }
+
+      .gap {
+        margin: 0 29px 0 0;
+      }
+
+      .background {
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        /* min-height: 100vh; */
+        height: 100%;
+        width: 100.19vw;
+        background-image: url(https://www.fitathletic.com/wp-content/uploads/2022/08/5-Benefits-of-Developing-a-Strong-Fitness-Community.jpg);
+
+        background-repeat: no-repeat;
+        background-size: cover;
+        z-index: -1;
+        filter: blur(3px) brightness(40%);
+      }
+
+      .container {
+        color: black;
+
+        margin-top: 50px;
+        display: flex;
+        align-items: center;
+
+        flex-direction: column;
+
+        /* justify-content: center;
+        align-content: center; */
+      }
+
+      .cont {
+        margin-top: 23px;
+      }
+
+      .con {
+        margin: 30px 20px 0 0;
+        font-weight: bold;
+      }
+
+      .con1 {
+        margin: 28px 10px 0 20px;
+        font-size:20px;
+        font-weight: lighter;
+      }
+
+      .container h1 {
+        font-size: 60px;
+        width: 448px;
+      }
+
+      .container h1:first-child {
+        margin-left: 104px;
+      }
+
+      /* 👇another important point , how to increase gap between icon and upcoming text.*/
+
+      h4 ::before {
+        margin-right: 10px;
+        margin-left: 10px;
+      }
+
+      /* .fix :: before{
+        margin-right:10px;
+        margin-left:10px;
+      } */
+
+      b {
+        color: red;
+      }
+
+      .fix {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .fix h4 a {
+        text-decoration: none;
+      }
+
+      /* 👇another important information , how to change size of icons. */
+
+      .fa-brands {
+        font-size: 20px;
+      }
+      .fa-instagram {
+        font-size: 20px;
+      }
+      .fa-twitter {
+        font-size: 20px;
+      }
+
+
+
+    </style>
+  </head>
+  <body>
+    <div class="background"></div>
+    <!-- background blur krne k liye body p effect mt laga alag div bana jismain kuch na ho or usmain image daalke effect laga de     -->
+    <nav class="nav">
+      <ul>
+        <li class="logo"><img src="new one.png" alt="" /></li>
+        <li class="gap"><a href="home.html">HOME</a></li>
+        <li class="gap"><a href="about.html">ABOUT US</a></li>
+        <li class="gap"><a href="supplements.html">SUPPLEMENTS</a></li>
+        <li class="gap"><a href="subs.html">SUBSCRIPTION</a></li>
+        <li class="gap"><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <h1>NO <b>EXCUSES</b></h1>
+      <h1>GET FIT WITH US</h1>
+      <h4 class="cont">
+        <i class="fas fa-map-marker-alt"> Sector - 6 NEAR JC BOSE UNIVERSITY </i>
+      </h4>
+      <h4 class="cont">
+        <i class="fa-solid fa-phone">932019XXXX , 9810234xxx</i>
+      </h4>
+      <h4 class="cont">
+        <i class="fas fa-envelope-open">negiaayush8845@gmail.com</i>
+      </h4>
+      <h4 class="cont">
+        <i class="fas fa-clock"></i>MONDAY - SUNDAY , 05:30 - 22:30
+      </h4>
+    </div>
+
+    <div class="fix">
+      <h4 class="con">
+        <i class="fa-brands fa-instagram"
+          ><a style = "padding:3px" href="https://www.instagram.com/shahishivam27/?next=%2F"
+            >Shivam Sir</a
+          ></i
+        >
+      </h4>
+      <h4 class="con1">
+        <i class="fa-brands fa-x-twitter"></i><a class = "asd" style = "padding:3px" href="Aayush Sir" onclick="showAlert(event)" >Aayush Sir</a></i>
+      </h4>
+    </div>
+
+    <!-- <style src = "contstyle.js"></style>
+  -->
+
+  </body>
+</html>

@@ -1,0 +1,267 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        color: white;
+        font-family: "Baloo Bhai 2", sans-serif;
+      }
+
+      
+      @keyframes transitionin{
+        from{
+          transform:translateY(-60px);
+        }
+        to{
+          transform:translateY(0);
+        }
+      }
+
+      main{
+        animation:transitionin 0.75s ;
+      }
+      main {
+        /* background-image: url(img6.jpg);
+        background-size: 100vw 100vh; */
+        background-color: black;
+        color: black;
+        height: 100%;
+        width:101.2%;
+      }
+
+
+
+.logo img {
+    width: 80px;
+    height: 70px;
+    margin: 5px 702px 0 5px;
+  }
+
+  nav {
+    position: sticky;
+    z-index: 9999;
+    width: 100.1vw;
+    top: 0px;
+    /* position:relative;
+    z-index: 1  ; */
+  }
+
+  .nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    background-color:black;
+    /* opacity: 2%; */
+    /* position:relative;
+    z-index:1; */
+  }
+
+  .gap a {
+    text-decoration: none;
+    padding: 5px;
+  }
+
+  a:hover {
+    background-color: yellowgreen;
+    color: black;
+    border-radius: 10px;
+    /* padding: 5px; */
+    /* font-size:17px; */
+    /* font-stretch: expanded; */
+  }
+
+  .gap {
+    margin: 0 29px 0 0;
+  }
+
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+}
+
+/* Supplement Categories */
+.supplement-categories {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.category-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+}
+
+.category-btn:hover {
+    background-color: #555;
+}
+
+/* Supplements List */
+.supplements-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.supplement-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0px 8px rgb(230, 220, 220);
+    transition: transform 0.3s ease;
+    font-weight:900;
+}
+.supplement-item-vitamins{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0px 8px rgb(230, 220, 220);
+    transition: transform 0.3s ease;
+    font-weight:900;
+}
+
+.supplement-item-vitamins h3{
+    color:black;
+    font-size: 1.5rem;
+    margin-bottom:20px;
+}
+
+.supplement-item-vitamins p{
+    margin-bottom: 44px;
+}
+
+.supplement-item-vitamins:hover{
+    transform: scale(1.05);
+}
+
+
+.supplement-item-aminoacids{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0px 8px rgb(230, 220, 220);
+    transition: transform 0.3s ease;
+    font-weight:900;
+}
+
+.supplement-item-aminoacids p{
+    margin-bottom: 30px;
+}
+
+.supplement-item-aminoacids h3{
+    color:black;
+    font-size: 1.5rem;
+
+}
+
+.supplement-item-aminoacids:hover{
+    transform: scale(1.05);
+}
+
+.supplement-item:hover {
+    transform: scale(1.05);
+}
+
+.supplement-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.supplement-item h3 {
+    font-size: 1.5rem;
+    margin: 15px 0;
+    color:black;
+}
+
+.supplement-item p {
+    font-size: 1rem;
+    color: #555;
+}
+.supplement-item-aminoacids p {
+    font-size: 1rem;
+    color: #555;
+}
+.supplement-item-vitamins p {
+    font-size: 1rem;
+    color: #555;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    margin-top: 10px;
+}
+
+.buy-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.buy-btn:hover {
+    background-color: #218838;
+}
+
+
+.supplement-item-vitamins img{
+    height:251px;
+    width:246px;
+    margin-bottom:10px;
+}
+
+
+.supplement-item-aminoacids img{
+    margin-top: 18px;
+    height:236px;
+    width:246px;
+}
+
+
+.container7{
+    display:flex;
+    justify-content: center;
+    margin-top:20px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
